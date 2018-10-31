@@ -1,5 +1,10 @@
-# Hydrostatic stress gradient estimation for different
-  mesh refiment strategies
+# Hydrostatic stress gradient estimation for different mesh refiment strategies
+
+<figure>
+  <img src="img/mesh_diagonal.svg" alt="mesh with diagonal partition"/>
+  <figcaption>Mesh refinement with diagonal partition,
+  `bend_diagonal.inp` file</figcaption>
+</figure>
 
 ### Abaqus job files:
 
@@ -29,4 +34,13 @@ other files.
 
         $ abaqus continue user=hydra.f j=bend_uniform
 
-In the `results` directory the generated `*.jac` files are saved for reference.
+1. Repeat the above instructions for `bend_diagonal`, `bend_trapezoidal`,
+   `bend_mpc`.
+
+### Results
+
+<figure>
+  <img src="results/1.png" alt="abaqus results"/>
+  <figcaption>Hydrostic stress gradienti for all mesh
+  refinement strategies, y-component</figcaption>
+</figure>
