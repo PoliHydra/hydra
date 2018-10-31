@@ -1,7 +1,7 @@
 # Hydrostatic stress gradient estimation for different mesh refiment strategies
 
 <figure>
-  <img src="img/mesh_diagonal.svg" alt="mesh with diagonal partition"/>
+  <img src="img/mesh_diagonal.svg" alt="mesh with diagonal partition"/ width="250">
   <figcaption>Mesh refinement with diagonal partition,
   `bend_diagonal.inp` file</figcaption>
 </figure>
@@ -40,7 +40,7 @@ other files.
 ### Results
 
 <figure>
-  <img src="results/1.png" alt="abaqus results"/>
+  <img src="results/bend.png" alt="abaqus results"/>
   <figcaption>Hydrostic stress gradienti for all mesh
   refinement strategies, y-component</figcaption>
 </figure>
