@@ -8,11 +8,6 @@ discussed in
 > fully coupled implementation of hydrogen embrittlement in FE
 > analysis. To be submitted.
 
-Mesh refinement with diagonal partition: `bend_diagonal.inp`
-
-![example of diagonal mesh refinement](img/mesh_diagonal.svg)
-
-
 ## Files
 
 ### Abaqus job files:
@@ -57,7 +52,7 @@ The hydrostic stress gradient components will be saved in `UVARM1`
 Hydrostratic stress gradient, (y-component) for all mesh refinement
 strategies:
 
-![Abaqus UVARM2 for all meshes](results/bend.png)
+![Abaqus UVARM2 for all meshes](img/bend.png)
 
 For reference the computed `*.jac` files are stored in subfolder
 [results](results).
