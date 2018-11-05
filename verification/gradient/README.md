@@ -1,10 +1,19 @@
 # Hydrostatic stress gradient estimation for different mesh refiment strategies
 
-<figure>
-  <img src="img/mesh_diagonal.svg" alt="mesh with diagonal partition"/ width="250">
-  <figcaption>Mesh refinement with diagonal partition,
-  `bend_diagonal.inp` file</figcaption>
-</figure>
+The pourpose of these tests is to verify the accuracy of the stress
+gradient estimation in presence of a non uniform mesh. These examples are
+discussed in
+
+> **G. Gobbi, C. Colombo, S. Miccoli, L. Vergani (2018)**. A
+> fully coupled implementation of hydrogen embrittlement in FE
+> analysis. To be submitted.
+
+Mesh refinement with diagonal partition: `bend_diagonal.inp`
+
+![example of diagonal mesh refinement](img/mesh_diagonal.svg)
+
+
+## Files
 
 ### Abaqus job files:
 
@@ -12,7 +21,7 @@
 - `bend_diagonal.inp` diagonal partition
 - `bend_trapezoidal.inp` trapezoidal elements at transition
 - `bend_mpc.inp` MPC (multi point constraints) at transition
-- `hydra.f`: user subroutine
+- `hydra.f`: user subroutine for hydrostratic stress gradient estimation
 - `hydra.inc`: user subroutine include file
 
 ### Hydra generated files:
@@ -20,15 +29,18 @@
 - `bend_*.jac`: auxiliary files for the computation of the inverse jacobian
   matrix
 
-### Run instructions.
+## Run instructions.
 
-Here instructions for `bend_uniform`, analogous instructions hold for the
-other files.
+Here instructions for running `bend_uniform`, analogous instructions
+hold for the other files.
 
 1. Generate the inverse Jacobian map
 
         $ abaqus datacheck j=bend_uniform
         $ abaqus python ../../abapython/mkjac.py bend_uniform
+
+   These commands will create `bend_uniform.jac`, which will be read by user
+   subroutine `hydra.f`
 
 1. Run the analysis
 
@@ -39,8 +51,13 @@ other files.
 
 ### Results
 
-<figure>
-  <img src="results/bend.png" alt="abaqus results"/>
-  <figcaption>Hydrostic stress gradienti for all mesh
-  refinement strategies, y-component</figcaption>
-</figure>
+The hydrostic stress gradient components will be saved in `UVARM1`
+(x-component) and `UVARM2` (y-component).
+
+Hydrostratic stress gradient, (y-component) for all mesh refinement
+strategies:
+
+![Abaqus UVARM2 for all meshes](results/bend.png)
+
+For reference the computed `*.jac` files are stored in subfolder
+[results](results).
