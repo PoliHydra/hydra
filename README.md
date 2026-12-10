@@ -35,13 +35,11 @@ directory itself.
 
 ## Compatibility issues
 
-- symlinks: as *hydra* was developed under a Unix-like (actually
-  mostly Posix compliant) operating system, its source distribution
-  contains [symbolic
-  links](https://en.wikipedia.org/wiki/Symbolic_link). Symlinks are
-  fully supported only in Windows 10, see
-  <https://blogs.windows.com/buildingapps/2016/12/02/symlinks-windows-10/>.
-  Under previous versions of Windows, symbolic links may be get
-  substituted by a small text file containing the name of the file
-  they are pointing to. In such cases simply copy the original file in
-  place of the symlink.
+- symlinks: the source distribution contains [symbolic
+  links](https://en.wikipedia.org/wiki/Symbolic_link). When Git's
+  [`core.symlinks`](https://git-scm.com/docs/git-config#Documentation/git-config.txt-coresymlinks)
+  setting is `false`, Git checks out symbolic links as small text files
+  containing the target path. This can occur on systems where symlinks
+  are unavailable or disabled. In such cases, replace each of these text
+  files with a copy of its target file, resolving the target path relative
+  to the directory containing the text file.
