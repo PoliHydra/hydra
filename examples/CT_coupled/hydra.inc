@@ -8,7 +8,7 @@ C     CPx4R{T}
       PARAMETER (NELHGPT=1)
 
       COMMON /kELHI/ nelh, kelhlab(nelhmax), kelhinc(NELHINC,nelhmax)
-      COMMON /kELHD/ delhgradph(ND,NELHGPT,nelhmax), 
+      COMMON /kELHD/ delhgradph(ND,NELHGPT,nelhmax),
      +               delhjac(ND,NELHINC,NELHGPT,nelhmax),
      +               delhpeeq0(NELHGPT,nelhmax),
      +               delhpeeqC(NELHGPT,nelhmax),
