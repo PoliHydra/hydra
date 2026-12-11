@@ -8,9 +8,9 @@ X axis horizontal, Y axis vertical
 *INCLUDE, INPUT=_cohes.inp
 ** equation for mirror nodes
 *INCLUDE, INPUT=_equation.inp
-** 
+**
 ** MATERIALS
-** 
+**
 *INCLUDE, INPUT=_AISI.inp
 *USER OUTPUT VARIABLES
 4
@@ -21,15 +21,15 @@ HYDRA, 1.0
 COHES, 1.0
 *INITIAL CONDITIONS, TYPE=FIELD, VARIABLE=2, FILE=H-2massdiff, OUTPUT VARIABLE=NNC, INTERPOLATE
 ** ----------------------------------------------------------------
-** 
+**
 ** STEP: Step-1
-** 
+**
 *STEP, NAME=Step-1, INC=300
 *STATIC, STABILIZE
 0.005, 1, 1e-10, 0.01
 **
 ** BOUNDARY CONDITIONS
-** 
+**
 *BOUNDARY
 YDISPL1, 2, 2, 0.0
 XDISPL, 1, 1, 0.0
