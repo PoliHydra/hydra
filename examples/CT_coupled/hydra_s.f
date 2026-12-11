@@ -25,7 +25,7 @@ C read jacobian
               read(100,'(A80)',END=101) HEADER
               read(100,*,ERR=333,END=333) kelhlab(i)
               read(100,*,ERR=333,END=333) (kelhinc(j,i), j=1,NELHINC)
-              read(100,*,ERR=333,END=333) 
+              read(100,*,ERR=333,END=333)
      +                ((delhjac(k,j,1,i),j=1,NELHINC),k=1,ND)
           end do
           call STDB_ABQERR(-3,'hydra: nelhmax too small',
@@ -189,7 +189,7 @@ c attribute_4 == 4: check that results are nodal averaged values
 
       do i=1,nelh
           do j=1,NELHINC
-              l = kelhinc(j,i) 
+              l = kelhinc(j,i)
               do k=1,nnd
                   if (kndhlab(k) .eq. l) then
                      kincel(j) = k
@@ -240,7 +240,7 @@ C
       CHARACTER*3 FLGRAY(15)
       DIMENSION UVAR(NUVARM),DIRECT(3,3),T(3,3),TIME(2)
       DIMENSION ARRAY(15),JARRAY(15),JMAC(*),JMATYP(*),COORD(*)
-      
+
       CALL GETVRM('PE',ARRAY,JARRAY,FLGRAY,JRCD,JMAC,JMATYP,
      1 MATLAYO,LACCFLA)
 
@@ -315,7 +315,7 @@ C save current PEEQ
           aNt=((2)**(0.5))*(2.D16)/(0.286)
           dNtdep=0
 	  endif
- 
+
       DUDT = 1 + (aNt*aKt*aNl)/(aKt*Cl+aNl)**2
       DU = DUDT * DTEMP + ((aKt*Cl)/(aKt*Cl+aNl))*dNtdep*DPEEQ
       U = U+DU

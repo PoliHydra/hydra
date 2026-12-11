@@ -1,4 +1,4 @@
-      
+
       SUBROUTINE UEXTERNALDB(LOP,LRESTART,TIME,DTIME,KSTEP,KINC)
 
       INCLUDE 'ABA_PARAM.INC'
@@ -24,7 +24,7 @@
               read(100,*,ERR=333,END=101) kelmap(1,i), kelmap(2,i)
               dprop(N_DEC,i) = 1.0
  100      continue
-          CALL STDB_ABQERR(-3,'conc.f: nelcohmax to small', 0, 0.0, 
+          CALL STDB_ABQERR(-3,'conc.f: nelcohmax to small', 0, 0.0,
      +        '       ')
  101      continue
           nelmap = i-1
@@ -62,7 +62,7 @@ C     if (CMNAME /= 'COH') RETURN
       CALL STDB_ABQERR(-3,'conc.f: unmapped cohesive element %I', NOEL,
      + 0.0, '       ')
  101  continue
-       
+
       FIELD(N_DEC) = dprop(N_DEC,i)
       STATEV(N_DEC) = dprop(N_DEC,i)
 C     write(*,*) 'USDFLD', NOEL, NPT, NFIELD, FIELD(N_DEC)
