@@ -5,24 +5,24 @@ X axis horizontal, Y axis vertical
 ** ----------------------------------------------------------------
 *INCLUDE, INPUT=_geometry.inp
 *INCLUDE, INPUT=_solid.inp
-** 
+**
 ** MATERIALS
-** 
+**
 *INCLUDE, INPUT=_AISI.inp
 ** fictitious density, used for defining GRAV in *DLOAD card below
 *DENSITY
 1.0
 ** ----------------------------------------------------------------
-** 
+**
 ** STEP: Step-1
-** 
+**
 *STEP, NAME=Step-1
 Static preload
 *STATIC
 1.0, 1.0,
 **
 ** BOUNDARY CONDITIONS
-** 
+**
 *BOUNDARY
 YDISPL, 2, 2, 0.0
 XDISPL, 1, 1, 0.0

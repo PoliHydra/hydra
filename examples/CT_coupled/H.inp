@@ -48,7 +48,7 @@ HYDRA, 7.109e+15
  BOUNDARY, 11, 11, 7.109e+15
       SYM, 2, 2, 0.0
      HOLE, 2, 2, 0.22
-*Output, field, frequency=20, variable=PRESELECT 
+*Output, field, frequency=20, variable=PRESELECT
 *Element Output, directions=YES
 UVARM
 *Element Output, Elset=COHES
@@ -56,9 +56,9 @@ SDV
 *Element Output, Elset=HYDRA
 SDV
 **
-*EL FILE,ELSET=HYDRA,POSITION=AVERAGED 
+*EL FILE,ELSET=HYDRA,POSITION=AVERAGED
 SINV,UVARM
-** 
+**
 *Output, history, frequency=20, variable=PRESELECT
 *Node Output, nset=HOLE
 RF2,
