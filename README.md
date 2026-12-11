@@ -26,7 +26,7 @@ need of a proper installation, however some prerequisites are needed:
 - a fairly recent [python](https://www.python.org) installation, in addition
   to the python version shipped with Abaqus. Currently version 2.7 or
   3.6 are suggested.
-  
+
 For the example problems in the `examples` and `verification`
 directories a `README` file is present, with step-by-step instructions
 for executing the described analyses. These instructions are written
