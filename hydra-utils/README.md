@@ -2,16 +2,18 @@
 
 ## Contents
 
-`gencoh.py` is a python script for generating an Abaqus cohesive
+`gencoh.py` is a Python script for generating an Abaqus cohesive
 material definition with a trapezoidal TSL.
 
 ## Installation and running
 
-The code requires Python 2.7 or Python 3 and
-[NumPy](http://www.numpy.org) 1.10 or newer.
+The package requires Python 3.9 or newer. From the `hydra-utils` directory,
+install it and run the `gencoh` command.
 
-        $ pip install --upgrade 'numpy>=1.10'
+        $ python3 -m pip install .
+        $ gencoh 0.00075 0.00975 0.0157 2600 > aba.inp
 
-The scripts can be run without the need for installation, e. g.:
+If [NumPy](https://numpy.org/) 1.10 or newer is already installed, you can
+also run the script directly.
 
-        $ python gencoh.py 0.00075 0.00975 0.0157 2600 > aba.inp
+        $ python3 gencoh.py 0.00075 0.00975 0.0157 2600 > aba.inp
