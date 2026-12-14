@@ -17,3 +17,9 @@ If [NumPy](https://numpy.org/) 1.10 or newer is already installed, you can
 also run the script directly.
 
         $ python3 gencoh.py 0.00075 0.00975 0.0157 2600 > aba.inp
+
+## Testing
+
+Run unit tests from the `hydra-utils` directory.
+
+        $ uv run --group test python -m pytest

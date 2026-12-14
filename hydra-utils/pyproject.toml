@@ -27,5 +27,8 @@ Homepage = "http://www.polihydra.org"
 [project.scripts]
 gencoh = "gencoh:main"
 
+[dependency-groups]
+test = ["pytest"]
+
 [tool.setuptools]
 py-modules = ["gencoh"]
